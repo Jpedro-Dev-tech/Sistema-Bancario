@@ -1,4 +1,16 @@
+package Entities;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+
+@Entity
 public class Pessoa {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
     private String nome;
     private String cpf;
     private String rg;
@@ -9,13 +21,14 @@ public class Pessoa {
 
 
     public Pessoa() {
-        this.nome = nome;
-        this.cpf = cpf;
-        this.rg = rg;
-        this.endereco = endereco;
-        this.telefone = telefone;
-        this.email = email;
-        this.dataNascimento = dataNascimento;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
     }
 
     public String getNome() {
@@ -76,7 +89,7 @@ public class Pessoa {
 
     @Override
     public String toString() {
-        return "Pessoa{" +
+        return "Entities.Pessoa{" +
                 "nome='" + nome + '\'' +
                 ", cpf='" + cpf + '\'' +
                 ", rg='" + rg + '\'' +

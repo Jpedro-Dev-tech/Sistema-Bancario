@@ -1,10 +1,12 @@
+package Service;
+
+import Entities.Pessoa;
 public class ContaBanco {
     private int numConta;
     private String tipo;
     private Pessoa dono;
     private double saldo;
     private boolean status;
-
 
     public void abrirConta(){
         setTipo(tipo);
@@ -110,7 +112,7 @@ public class ContaBanco {
 
     @Override
     public String toString() {
-        return "ContaBanco{" +
+        return "Service.ContaBanco{" +
                 "numConta=" + numConta +
                 ", tipo='" + tipo + '\'' +
                 ", dono=" + dono +

@@ -1,4 +1,15 @@
+import Entities.Pessoa;
+import Service.ContaBanco;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+import java.util.Scanner;
+
+@SpringBootApplication
+public class Main{
     public static void main(String[] args) {
+        SpringApplication.run(Main.class, args);
+
         ContaBanco conta = new ContaBanco();
         Pessoa usuario = new Pessoa();
         Scanner scanner = new Scanner(System.in);
@@ -107,7 +118,7 @@
                     conta.depositar(valor_depositado);
                     System.out.println("valor atual da conta é " + conta.getSaldo());
                     break;
-                    //Fechar Conta
+                //Fechar Conta
                 case 6:
                     System.out.println("Encerrar conta");
                     conta.fecharConta();
@@ -121,5 +132,6 @@
 
             }
         }
-        while (opcao != 0) ;
+        while (opcao != 0);
     }
+}
