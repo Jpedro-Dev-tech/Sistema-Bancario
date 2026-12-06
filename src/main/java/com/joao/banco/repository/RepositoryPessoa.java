@@ -1,6 +1,6 @@
-package Repository;
+package com.joao.banco.repository;
 
-import Entities.Pessoa;
+import com.joao.banco.entities.Pessoa;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

@@ -1,8 +1,12 @@
-package Entities;
+package com.joao.banco.entities;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 
 @Entity
+@Getter
+@Setter
 public class Pessoa {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

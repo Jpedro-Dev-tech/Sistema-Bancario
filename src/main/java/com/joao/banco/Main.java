@@ -1,8 +1,9 @@
-import Entities.Pessoa;
-import Service.ContaBanco;
+package com.joao.banco;
+
+import com.joao.banco.entities.Pessoa;
+import com.joao.banco.service.ContaBanco;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-
 import java.util.Scanner;
 
 @SpringBootApplication

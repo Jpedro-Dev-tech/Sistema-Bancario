@@ -1,6 +1,6 @@
-package Service;
+package com.joao.banco.service;
 
-import Entities.Pessoa;
+import com.joao.banco.entities.Pessoa;
 public class ContaBanco {
     private int numConta;
     private String tipo;
