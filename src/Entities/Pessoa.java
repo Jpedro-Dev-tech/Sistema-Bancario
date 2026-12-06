@@ -1,22 +1,25 @@
 package Entities;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 @Entity
 public class Pessoa {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-
+    @Column(name = "nome", nullable = false) //Essa anotação do JPA/Hibernate mapeia um atributo da classe para uma coluna do banco
     private String nome;
+    @Column(name = "cpf", nullable = false)
     private String cpf;
+    @Column(name = "rg",  nullable = false)
     private String rg;
+    @Column(name = "endereco",  nullable = false)
     private String endereco;
+    @Column(name = "telefone", nullable = false)
     private String telefone;
+    @Column(name = "email", nullable = false, unique = true)
     private String email;
+    @Column(name = "dataNascimento", nullable = false)
     private String dataNascimento;
 
 
